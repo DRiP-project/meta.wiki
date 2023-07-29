@@ -1,0 +1,1 @@
+- [We Need a GitHub for Academic Research](https://slate.com/technology/2017/04/we-need-a-github-for-academic-research.html) by Marcus Banks in Slate (April 20, 2017)
