@@ -1,4 +1,4 @@
-The wiki is still being developed. In the mean time, here is a list of recommended reading.
+The wiki is still [[being developed|Home (WIP)]]. In the mean time, here is a list of recommended reading:
 
 - [I wish we wrote research papers the way we write open-source code](https://www.linkedin.com/posts/agata-branczyk_research-opensource-openscience-activity-6843530675270877184-L1un/) by Aggie Branczyk (LinkedIn post)
 - [Should ex-academics at quantum tech companies embrace Agile frameworks like Scrum & Kanban?](https://www.linkedin.com/posts/agata-branczyk_quantumcomputing-agile-scrum-activity-6745019811497070593-cDp5/) by Aggie Branczyk (LinkedIn post)
