@@ -9,7 +9,7 @@ Networked Science was a term coined by Michael Nielsen in his book Reinventing D
 # Slow science
 https://yoshuabengio.org/2020/02/26/time-to-rethink-the-publication-process-in-machine-learning/
 # The Seeds of Science
-[Seeds of Science](https://www.theseedsofscience.org/) is an open access journal dedicated to nurturing promising ideas and helping them blossom into scientific innovation. Peer review is conducted through voting and commenting by a community of reviewers. The journal has an ISSN. As of Aug 12, 2023, there were 19 articles published (the first in May, 2021) and the journal had 287 reviewers listed on their site. 
+[Seeds of Science](https://www.theseedsofscience.org/) is an open access journal dedicated to nurturing promising ideas and helping them blossom into scientific innovation. Peer review is conducted through voting and commenting by a community of reviewers. The journal has an ISSN. As of Aug 12, 2023, there were 19 articles published (the first in May, 2021) and the journal had 287 reviewers listed on their site. The topics skew towards Biology, Psychology, and Metascience.
 
 On social media, the journal has given the impression that it is a repository of project proposals (see e.g. [this tweet](https://twitter.com/science_seeds/status/1483077785832800258?s=61&t=dLW4M6DfGz1pN3gMdlN7Tg)). This seems to be the case to the extent that the papers are encouraged to be speculative in nature, but it isn't a bank of explicitly-formulated open problems the way we aim for here. 
 
