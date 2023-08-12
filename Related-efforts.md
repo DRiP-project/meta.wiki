@@ -15,4 +15,7 @@ On social media, the journal has given the impression that it is a repository of
 
 Seeds of Science asks: "Can we create new organizational structures that promote greater creativity and diversity of thought in science?" and "Can people outside of academia make valuable contributions if given the proper platform and support?". They put strong emphasis on community and on scientific rigour. In these regards, we align philosophically. 
 
-# Independent research
+# Independent research/gentleman science
+
+---
+This page is being developed in [this issue](https://github.com/orgs/DRiP-project/projects/2?pane=issue&itemId=35710625). 
