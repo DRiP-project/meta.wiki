@@ -15,7 +15,14 @@ On social media, the journal has given the impression that it is a repository of
 
 Seeds of Science asks: "Can we create new organizational structures that promote greater creativity and diversity of thought in science?" and "Can people outside of academia make valuable contributions if given the proper platform and support?". They put strong emphasis on community and on scientific rigour. In these regards, we align philosophically. 
 
-# Independent research/gentleman science
+# Independent research
+
+There are two flavours of independent research:
+1. Working as a freelance researcher who gets paid for their research. This kind of research is usually _applied_ research that has some economic value. 
+2. Doing research as a hobby/passion project, while earning income via other means (other work, crowd-sourcing, investments, savings, etc.). This kind of research is more likely to be _curiosity-driven_, foundational research. 
+
+[[Denizen Scientists|Denizen Science]] usually come from the second category. 
+
 
 ---
 This page is being developed in [this issue](https://github.com/orgs/DRiP-project/projects/2?pane=issue&itemId=35710625). 
