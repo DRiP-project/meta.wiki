@@ -4,7 +4,7 @@ A list of resources for how to do research effectively.
 - [Richard Hamming - You and your research, 1986](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html)
 
 ## Literature review 
-- Wohlin, 2014, Guidelines for Snowballing in Systematic Literature Studies and a Replication in Software Engineering](https://www.wohlin.eu/ease14.pdf) 
+- [Wohlin, 2014, Guidelines for Snowballing in Systematic Literature Studies and a Replication in Software Engineering](https://www.wohlin.eu/ease14.pdf) 
 
 ## Reading Paper
 - [Nvidia blog, 2021, How to Read Research Papers: A Pragmatic Approach for ML Practitioners](https://developer.nvidia.com/blog/how-to-read-research-papers-a-pragmatic-approach-for-ml-practitioners/)
